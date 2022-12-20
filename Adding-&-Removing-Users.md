@@ -27,5 +27,8 @@ You can do this by saying "**Alexa, learn my voice**" to your Alexa device.
 
 ![image](https://user-images.githubusercontent.com/19337854/208673394-eb946b19-2b95-40c4-a9b8-4f1ac432eb2d.png)
 
+## Step 3: Removing Users (Optional)
+1. To remove a user, press the 'Delete User' button next to the user you want to remove.
+
 ## Conclusion
 By following the above steps, you should now see your Alexa Voice Profile linked to Alexa.EmbyController.
