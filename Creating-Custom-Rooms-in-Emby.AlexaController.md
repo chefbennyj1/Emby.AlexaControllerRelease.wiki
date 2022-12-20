@@ -1,7 +1,7 @@
 # Adding a Room using Alexa.EmbyController
 **Important Note: Adding a user is a pre-requisite to this step, see that part of the wiki [here](https://github.com/chefbennyj1/Emby.AlexaControllerRelease/wiki/Adding-&-Removing-Users).**
 
-## Step 1: Creating the room
+## Step 1: Creating a room
 
 1. Press the Create New Room button in the '**Customization**' tab of Emby.AlexaController.
 
@@ -16,7 +16,7 @@ _**Note:** Replace {custom skill invocation name} with the custom invocation nam
 
 ![image](https://user-images.githubusercontent.com/19337854/208685267-e257d1e5-3033-423b-a08b-5ac0cc2a697d.png)
 
-## Step 2: Removing the room (Optional)
+## Step 2: Removing a room (Optional)
 1. To remove a room, press the red 'Delete Room' button next to the room you wish to remove.
 
 ![image](https://user-images.githubusercontent.com/19337854/208687800-edb7fb17-a26c-493f-a0b8-7337149584cd.png)
