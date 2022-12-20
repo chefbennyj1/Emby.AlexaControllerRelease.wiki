@@ -1,12 +1,11 @@
 # Setting up a Reverse Proxy
 
-## What is a reverse proxy?
-
 ### Definitions:
 1. Server - The reverse proxy itself (NGINX/Caddy/etc...)
 2. Group of servers - The destination (Emby, etc...)
 3. Client - The person/thing making the request (Alexa, etc...)
 
+## What is a reverse proxy?
 
 A reverse proxy is a server that sits in front of a group of servers and acts as a single point of contact for clients. It forwards requests from clients to the appropriate server from the group of servers and returns the response provided back to the client.
 
