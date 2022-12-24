@@ -62,7 +62,33 @@ The Skills Management API is a secure way to access Alexa Skills using Login wit
 
 8. Select "Save"
 
-## Step 4: Using the Security Profile Client ID
+## Step 4: Enable Login with Amazon with the new Security Profile
+
+1. Head over to the "Login with Amazon" tab in the developer console.
+
+![head_over_to_login](https://user-images.githubusercontent.com/6015358/209443239-b6a37d69-b83b-4f8f-9918-fc55186b304f.png)
+
+2.Locate the drop-down "Select a Security Profile"
+
+![head_over_to_login_2](https://user-images.githubusercontent.com/6015358/209443262-1fba47fa-8d67-40f2-a92e-d6f091c33ac1.png)
+
+3. Select the newly created "AlexaEmbyController" security profile, and press the "Confirm" button.
+
+![head_over_to_login_3](https://user-images.githubusercontent.com/6015358/209443285-53a9667f-e72a-493a-a879-0e99f66fae30.png)
+
+4. The page will display a new modal popup asking for a "Consent Privacy Notice URL".
+
+![head_over_to_login_4](https://user-images.githubusercontent.com/6015358/209443323-352a2751-451e-4e31-b5da-cbcc6ee1480a.png)
+
+5. You may enter a link to a personal Consent or Privacy notice if you wish, or simply enter a dummy url: **"https://example.com/privacy.html"**.
+
+6. Press "Save"
+
+![head_over_to_login_5](https://user-images.githubusercontent.com/6015358/209443372-a9ec81f2-355c-4590-a974-88124bd6cf2e.png)
+
+The security profile is now setup for Login with Amazon.
+
+## Step 5: Using the Security Profile Client ID in Emby.AlexaController to access Alexa securely.
 
 1. Copy the **Client ID** from the security profile.
 
@@ -73,6 +99,7 @@ The Skills Management API is a secure way to access Alexa Skills using Login wit
 ![8](https://user-images.githubusercontent.com/6015358/208309212-89f5c1a6-64ed-4cd0-91ab-024db9deb89f.png)
 
 3. Select the "Save" button
+
 
 
 ## Conclusion
