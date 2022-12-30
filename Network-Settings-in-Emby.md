@@ -31,4 +31,8 @@ To set the "Secure Connection Mode":
 
 6. Click "Save" to apply the changes.
 
-It is important to note that setting the "Secure Connection Mode" to "Behind Reverse Proxy" requires that you have a valid SSL certificate installed on your reverse proxy. If you do not have a valid SSL certificate, clients will not be able to connect to the server.
+This will cause a server to have to restart. 
+
+Do this before continuing.
+
+
