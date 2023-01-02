@@ -57,8 +57,7 @@ The Skills Management API is a secure way to access Alexa Skills using Login wit
 
 7. Copy the "Allowed Return URLs" data from the dialoginto the "Allowed Return URLs" text input of your "AlexaEmbyController" security profile.
 
-![9](https://user-images.githubusercontent.com/6015358/208310286-85c84cdf-1392-4f97-96ba-347c82c6afe1.png)
-
+![image](https://user-images.githubusercontent.com/19337854/210225882-7d28912f-9b9d-4470-9e25-53a712d9ef4d.png)
 
 8. Select "Save"
 
