@@ -21,5 +21,5 @@ _**Note:** Replace {custom skill invocation name} with the custom invocation nam
 
 ![image](https://user-images.githubusercontent.com/19337854/208687800-edb7fb17-a26c-493f-a0b8-7337149584cd.png)
 
-## Conclusion:
+## Conclusion
 You should now see your custom room in the 'Rooms Table' of Emby.AlexaController.
