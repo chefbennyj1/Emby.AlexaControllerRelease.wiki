@@ -31,8 +31,6 @@ To set the "Secure Connection Mode":
 
 6. Click "Save" to apply the changes.
 
-This will cause a server to have to restart. 
-
-Do this before continuing.
+7. Restart your Emby Server.
 
 
