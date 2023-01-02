@@ -28,6 +28,8 @@ One way to set up HTTPS for your domain free of charge is to use the [Let's Encr
 ## Example Configuration File for Caddy1 
 _Please note, setting up your reverse proxy may be outside our scope of support for this plugin._
 
+You can download an example CADDYFILE to modify for your reverse proxy. **Note: This file is only for Caddy1**
+
 _Replacements to be made in above CADDY FILE:_
 1. YOUR_DOMAIN_NAME = Your domain name without 'https' or 'www' (e.g. "MyDomainName.com")
 2. INTERNAL_IP_OF_YOUR_EMBY_SERVER = The IP address and port of your Emby Server (e.g. 192.168.1.2:8096) **DO NOT use 127.0.0.1 or localhost.**
