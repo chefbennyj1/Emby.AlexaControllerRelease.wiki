@@ -29,6 +29,7 @@ One way to set up HTTPS for your domain free of charge is to use the [Let's Encr
 _Please note, setting up your reverse proxy may be outside our scope of support for this plugin._
 
 You can download an example CADDYFILE to modify for your reverse proxy. **Note: This file is only for Caddy V1**
+
 You can download Caddy Version 1 from Caddy's Github Repo [here](https://github.com/caddyserver/caddy/releases/tag/v1.0.4)
 
 _Changes required in Example Caddy File:_
