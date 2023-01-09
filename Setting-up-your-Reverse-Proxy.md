@@ -34,6 +34,8 @@ One way to set up HTTPS for your domain free of charge is to use the [Let's Encr
 4. Open the file in your favorite text editor
 
 `
+
+
 your.domain.name.com {
 
 
