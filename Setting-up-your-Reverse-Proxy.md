@@ -32,7 +32,7 @@ We suggest using Caddy Server because it is the easiest to get running, and very
 
 1. Download Caddy for your operating system here: [Caddy Server Download](https://caddyserver.com/download)
 2. Place Caddy in a folder.
-3. Create a file in thwe folder named: "Caddyfile" with no extension.
+3. Create a file in the folder named: "Caddyfile" with no extension.
 4. Open the file in your favorite text editor
 
 ```
@@ -63,7 +63,7 @@ header {
 
 
 ```
-5. Save the Caddyfile
+5. Make the appropriate changes the code above (your domain name, and emby server address) Save the Caddyfile
 6. Open CMD prompt/Terminal
 7. Navigate to the Caddy folder
 8. Use the command "Caddy run"
