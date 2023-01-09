@@ -33,16 +33,13 @@ One way to set up HTTPS for your domain free of charge is to use the [Let's Encr
 3. Create a file in thwe folder named: "Caddyfile" with no extension.
 4. Open the file in your favorite text editor
 
-`
+```
 
 
 your.domain.name.com {
-
-
 	route /*
         #your emby server url
 	reverse_proxy 192.168.x.xxx:8096
-
 
 header {
 	# disable FLoC tracking
@@ -63,7 +60,7 @@ header {
 }
 
 
-`
+```
 5. Save the Caddyfile
 6. Open CMD prompt/Terminal
 7. Navigate to the Caddy folder
