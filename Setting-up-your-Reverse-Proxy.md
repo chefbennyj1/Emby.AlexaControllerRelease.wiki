@@ -25,8 +25,10 @@ You can purchase a domain from a registrar (e.g. GoDaddy)
 ## How do I setup HTTPS (SSL/TLS) secure connection to my domain?
 One way to set up HTTPS for your domain free of charge is to use the [Let's Encrypt](https://letsencrypt.org/) service. Let's Encrypt is a certificate authority that provides free SSL/TLS certificates. You can use the certificates issued by Let's Encrypt with your reverse proxy to secure your connection to Emby Server. A secure connection is required, otherwise Amazon will not allow you to use your domain.
 
-##Create a reverse Proxy using Caddy Server
+## Create a reverse Proxy using Caddy Server
 ![caddy-logo](https://user-images.githubusercontent.com/6015358/211389403-ab7e4d72-6c1b-4cff-a78a-6114bba68430.svg)
+
+We suggest using Caddy Server because it is the easiest to get running, and very powerful.
 
 1. Download Caddy for your operating system here: [Caddy Server Download](https://caddyserver.com/download)
 2. Place Caddy in a folder.
