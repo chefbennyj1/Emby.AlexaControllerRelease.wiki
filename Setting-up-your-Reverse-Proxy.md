@@ -12,6 +12,9 @@ A reverse proxy is a server that sits in front of a group of servers and acts as
 ## How do I setup a Reverse Proxy?
 To set up a reverse proxy, you can use a program like Caddy or Nginx. These programs allow you to configure the reverse proxy and specify the servers that it should forward requests to.
 
+Here is our tutorial video on the setup for CaddyV2:
+https://youtu.be/AUGhes1Wdnc
+
 ## How does the reverse proxy connect to Emby.AlexaController?
 To use a reverse proxy with Emby Server, you will need a domain with SSL/TLS pointing to the IP of your Emby Server at the endpoint /emby/alexa (e.g {my ip address}/emby/Alexa. This will allow you to access your Emby Server securely via the reverse proxy.
 
